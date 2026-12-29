@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogMall Consulta</title>
+<meta name="description" content="Script interno da LogMall que consulta, somente leitura, promoções, tarifas e frete da própria loja no Mercado Livre.">
+<link rel="icon" type="image/png" href="icone.png">
+<style>
+  :root { --fundo: #fdf8f3; --texto: #33231a; --marca: #7c3a0f; --linha: #e6d3c3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  img { display: block; width: min(100%, 20rem); height: auto; }
+  h1 { margin: 2rem 0 .5rem; font-size: 2rem; line-height: 1.2; color: var(--marca); }
+  h2 { margin: 0 0 .25rem; font-size: 1.125rem; color: var(--marca); }
+  p { margin: 0; }
+  section { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--linha); }
+</style>
+</head>
+<body>
+<main>
+  <img src="logotipo.png" width="800" height="301" alt="LogMall">
+  <h1>LogMall Consulta</h1>
+  <p>Script interno da LogMall, usado somente na nossa própria loja no Mercado Livre. Não é vendido nem oferecido a outros vendedores.</p>
+  <section>
+    <h2>O que faz</h2>
+    <p>Consulta, uma vez por dia e somente leitura, os anúncios ativos, as promoções e convites, as tarifas e o custo de frete da loja. Grava o resultado em planilhas para calcular a margem de cada produto.</p>
+  </section>
+  <section>
+    <h2>O que não faz</h2>
+    <p>Não altera preços, promoções, anúncios ou estoque e não envia mensagens a compradores.</p>
+  </section>
+  <section>
+    <h2>Como funciona</h2>
+    <p>Script em Python, executado em um computador da empresa, com acesso autorizado pelo titular da conta (OAuth 2.0). As credenciais ficam cifradas nesse computador.</p>
+  </section>
+</main>
+</body>
+</html>
